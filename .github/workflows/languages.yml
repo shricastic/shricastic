@@ -1,0 +1,38 @@
+# Rebuilds the language usage bar shown in README.md and publishes it to the `output` branch.
+name: Language usage
+
+on:
+  schedule:
+    - cron: "0 */12 * * *"
+  workflow_dispatch:
+  push:
+    branches: [master]
+    paths: [scripts/languages.mjs, .github/workflows/languages.yml]
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Render language bar
+        run: node scripts/languages.mjs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_USER: ${{ github.repository_owner }}
+
+      - name: Push to output branch
+        uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: output
+          build_dir: dist
+          commit_message: Update language usage
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

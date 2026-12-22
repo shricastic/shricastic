@@ -1,4 +1,4 @@
-### Shri ;)
+### Hey, Shri here ;)
 
 Currently working on AI agents, Web3 and cloud.
 

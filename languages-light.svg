@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="98" viewBox="0 0 840 98" role="img" aria-label="Language usage: Jupyter Notebook 34.2%, JavaScript 22.0%, TypeScript 14.3%, Rust 9.8%, CSS 7.2%, Python 3.6%, C++ 3.2%, Other 5.7%">
+  <style>
+    text { font: 12px -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif; }
+    .name { fill: #1f2328; font-weight: 600; }
+    .pct { fill: #59636e; font-variant-numeric: tabular-nums; }
+    .lead { fill: none; stroke: #d1d9e0; stroke-width: 1; }
+  </style>
+  <defs><clipPath id="bar"><rect x="4" y="34" width="832" height="12" rx="6"/></clipPath></defs>
+  <g clip-path="url(#bar)">
+    <rect x="4.00" y="34" width="282.30" height="12" fill="#DA5B0B"/>
+    <rect x="288.30" y="34" width="180.96" height="12" fill="#f1e05a"/>
+    <rect x="471.26" y="34" width="116.93" height="12" fill="#3178c6"/>
+    <rect x="590.18" y="34" width="79.44" height="12" fill="#dea584"/>
+    <rect x="671.63" y="34" width="58.15" height="12" fill="#563d7c"/>
+    <rect x="731.77" y="34" width="28.09" height="12" fill="#3572A5"/>
+    <rect x="761.86" y="34" width="24.37" height="12" fill="#f34b7d"/>
+    <rect x="788.24" y="34" width="45.76" height="12" fill="#8b949e"/>
+  </g>
+    <path class="lead" d="M145.15 31 L145.15 24.5 L146.15 18"/>
+    <text x="146.15" y="12" text-anchor="middle"><tspan class="name">Jupyter Notebook</tspan> <tspan class="pct">34.2%</tspan></text>
+    <path class="lead" d="M378.78 49 L378.78 55.5 L379.78 62"/>
+    <text x="379.78" y="78" text-anchor="middle"><tspan class="name">JavaScript</tspan> <tspan class="pct">22.0%</tspan></text>
+    <path class="lead" d="M529.72 31 L529.72 24.5 L530.72 18"/>
+    <text x="530.72" y="12" text-anchor="middle"><tspan class="name">TypeScript</tspan> <tspan class="pct">14.3%</tspan></text>
+    <path class="lead" d="M629.91 49 L629.91 55.5 L630.91 62"/>
+    <text x="630.91" y="78" text-anchor="middle"><tspan class="name">Rust</tspan> <tspan class="pct">9.8%</tspan></text>
+    <path class="lead" d="M700.70 31 L700.70 24.5 L701.70 18"/>
+    <text x="701.70" y="12" text-anchor="middle"><tspan class="name">CSS</tspan> <tspan class="pct">7.2%</tspan></text>
+    <path class="lead" d="M745.82 49 L745.82 55.5 L719.70 62"/>
+    <text x="719.70" y="78" text-anchor="middle"><tspan class="name">Python</tspan> <tspan class="pct">3.6%</tspan></text>
+    <path class="lead" d="M774.05 31 L774.05 24.5 L775.05 18"/>
+    <text x="775.05" y="12" text-anchor="middle"><tspan class="name">C++</tspan> <tspan class="pct">3.2%</tspan></text>
+    <path class="lead" d="M811.12 49 L811.12 55.5 L803.00 62"/>
+    <text x="803.00" y="78" text-anchor="middle"><tspan class="name">Other</tspan> <tspan class="pct">5.7%</tspan></text>
+</svg>
